@@ -29,6 +29,13 @@ Some implemented features are as follows:
 ![](images/12_en.png)
 
 # Changelog
+v1.3
+- Added global hotkey enumeration
+- Added message hook enumeration
+- Added process memory search
+- Optimized MCP performance
+- Optimized UI interface
+
 v1.2
 - Added automated AI MCP tool calling
 - Added support for HVCI
